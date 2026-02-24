@@ -1,0 +1,16 @@
+{
+  "frontend/src/index.css": "Custom OKLCH color system with FitKhao's health-tech green palette for light and dark modes, including primary greens, soft neutrals, and wellness-focused accent colors.",
+  "frontend/src/App.tsx": "Main application component that composes all page sections (Header, Hero, HowItWorks, WhyFitKhao, Plans, NutritionExpert, Locations, TrustSection, FinalCTA, Footer) into a single-page layout.",
+  "frontend/src/components/Header.tsx": "Responsive header with new FitKhao logo (Frame 12.png), tagline \"FitKhao, Fit Raho\" beside the logo, navigation menu, mobile sheet menu, and sticky scroll behavior with backdrop blur effect.",
+  "frontend/src/components/Hero.tsx": "Hero section with headline, subheading, CTA buttons, and wellness background image with gradient overlay.",
+  "frontend/src/components/HowItWorks.tsx": "Three-step process section displaying FitKhao's workflow with icons, step numbers, and connecting arrows.",
+  "frontend/src/components/WhyFitKhao.tsx": "Feature grid showcasing six key differentiators with checkmark icons and a highlighted value proposition card.",
+  "frontend/src/components/Plans.tsx": "Pricing section with two plan cards (7 Days Trial and 1 Month Subscription) featuring detailed features and CTAs.",
+  "frontend/src/components/NutritionExpert.tsx": "Profile card for Dr. Kalyani Ghosh with photo, credentials, and professional description.",
+  "frontend/src/components/Locations.tsx": "Service locations grid showing active (Chandannagar) and coming soon (Newtown, Ruby) areas with status badges.",
+  "frontend/src/components/TrustSection.tsx": "Four trust pillars displayed as cards with icons highlighting nutritionist design, hygienic kitchen, subscription model, and Indian-focused approach.",
+  "frontend/src/components/FinalCTA.tsx": "Call-to-action section with headline, journey start button, and app download buttons for Play Store and App Store.",
+  "frontend/src/components/Footer.tsx": "Footer with new FitKhao logo (Frame 12.png), tagline \"FitKhao, Fit Raho\", brand info, quick links, contact details, social media icons, and caffeine.ai attribution.",
+  "frontend/src/hooks/useQueries.ts": "Empty queries file as backend has no data operations; all content is static frontend rendering.",
+  "frontend/index.html": "HTML entry point with updated favicon using Frame 12.png logo, page title including \"FitKhao, Fit Raho\" tagline, and SEO meta description."
+}

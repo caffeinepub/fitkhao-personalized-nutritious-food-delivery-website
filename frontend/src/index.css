@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* FitKhao Health-Tech Green Palette */
+        --background: 0.99 0.005 140;
+        --foreground: 0.25 0.015 140;
+        
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.015 140;
+        
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.015 140;
+        
+        /* Primary: Fresh Green */
+        --primary: 0.65 0.18 145;
+        --primary-foreground: 0.99 0.005 140;
+        
+        /* Secondary: Soft Sage */
+        --secondary: 0.92 0.025 145;
+        --secondary-foreground: 0.35 0.02 140;
+        
+        --muted: 0.95 0.01 140;
+        --muted-foreground: 0.55 0.01 140;
+        
+        /* Accent: Vibrant Health Green */
+        --accent: 0.75 0.15 150;
+        --accent-foreground: 0.99 0.005 140;
+        
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.99 0.005 140;
+        
+        --border: 0.90 0.01 140;
+        --input: 0.90 0.01 140;
+        --ring: 0.65 0.18 145;
+        
+        /* Success: Wellness Green */
+        --success: 0.70 0.16 145;
+        --success-foreground: 0.99 0.005 140;
+        
+        /* Warning: Warm Orange */
+        --warning: 0.75 0.15 60;
+        --warning-foreground: 0.25 0.015 60;
+    }
+
+    .dark {
+        --background: 0.18 0.015 140;
+        --foreground: 0.95 0.01 140;
+        
+        --card: 0.22 0.02 140;
+        --card-foreground: 0.95 0.01 140;
+        
+        --popover: 0.22 0.02 140;
+        --popover-foreground: 0.95 0.01 140;
+        
+        --primary: 0.70 0.16 145;
+        --primary-foreground: 0.18 0.015 140;
+        
+        --secondary: 0.28 0.025 145;
+        --secondary-foreground: 0.95 0.01 140;
+        
+        --muted: 0.28 0.02 140;
+        --muted-foreground: 0.65 0.01 140;
+        
+        --accent: 0.65 0.15 150;
+        --accent-foreground: 0.95 0.01 140;
+        
+        --destructive: 0.65 0.22 27;
+        --destructive-foreground: 0.95 0.01 140;
+        
+        --border: 0.30 0.02 140;
+        --input: 0.30 0.02 140;
+        --ring: 0.70 0.16 145;
+        
+        --success: 0.65 0.15 145;
+        --success-foreground: 0.95 0.01 140;
+        
+        --warning: 0.70 0.14 60;
+        --warning-foreground: 0.95 0.01 140;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+    
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+}
+
